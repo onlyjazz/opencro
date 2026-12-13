@@ -17,7 +17,7 @@ app.use(express.static(path.join(__dirname, 'public')));
 // Routes
 app.get('/', (req, res) => {
   res.render('index', {
-    title: 'OpenCRO - How much of your value is at risk?'
+    title: 'OpenCRO - Your science works. Your value exposed - OpenCRO identifies the cyber and privacy threats most likely to impact revenue, regulatory approval, reputation, and patients.'
   });
 });
 
@@ -127,7 +127,30 @@ app.get('/assure-revenue-deployment', (req, res) => {
 
 app.get('/pricing', (req, res) => {
   res.render('pricing', {
-    title: 'OpenCRO Pricing - Fixed Outcome. Fixed Price.'
+    title: 'Pricing - Fixed Outcome. Fixed Price. Unlimited Support. | OpenCRO',
+    description: 'Fixed-price MedTech risk programs across three seasons of growth: The Sexy Start ($25,000), The Messy Middle ($75,000/yr) and The Funky Finish ($125,000+/yr). Fixed outcome, fixed price, unlimited support.'
+  });
+});
+
+// Offer detail pages: three seasons of MedTech growth
+app.get('/pricing/sexy-start', (req, res) => {
+  res.render('pricing-sexy-start', {
+    title: 'The Sexy Start - Risk Architecture for Seed to Series A MedTech ($25,000) | OpenCRO',
+    description: 'Risk architecture for seed to Series A MedTech teams. A 2-hour Sharpies-only Business Threat Modeling workshop, a custom 4D risk model benchmarked against 1,500+ FDA-cleared AI devices, dollar-quantified exposure and a prioritized mitigation roadmap.'
+  });
+});
+
+app.get('/pricing/messy-middle', (req, res) => {
+  res.render('pricing-messy-middle', {
+    title: 'The Messy Middle - Continuous Risk & FDA Cyber Operations for Scaling MedTech ($75,000/yr) | OpenCRO',
+    description: 'Continuous risk and FDA cybersecurity operations for scaling MedTech. Complete FDA Cybersecurity submission documentation package (1 device), quarterly risk audits and model updates, and unlimited cross-functional Slack and email support.'
+  });
+});
+
+app.get('/pricing/funky-finish', (req, res) => {
+  res.render('pricing-funky-finish', {
+    title: 'The Funky Finish - Enterprise Valuation & M&A/IPO Diligence Defense ($125,000+/yr) | OpenCRO',
+    description: 'Protect enterprise valuation and survive buyer and underwriter diligence. M&A and IPO diligence war room, pre-diligence red-flag audit and remediation, global and hospital compliance governance, and monthly Board risk briefings.'
   });
 });
 
@@ -182,7 +205,25 @@ app.get('/sitemap.xml', (req, res) => {
   </url>
   <url>
     <loc>https://opencro.com/pricing</loc>
-    <lastmod>2024-06-22</lastmod>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://opencro.com/pricing/sexy-start</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://opencro.com/pricing/messy-middle</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://opencro.com/pricing/funky-finish</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
